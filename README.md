@@ -1,4 +1,28 @@
-# Getting Started with Create React App
+# React Navbar Project
+
+A modern React application featuring a responsive home page with a top navigation bar containing Home, About Us, and Services sections.
+
+## Features
+
+- ✨ Modern React with TypeScript
+- 🎨 Responsive design with CSS Grid and Flexbox
+- 🧭 Smooth scrolling navigation
+- 📱 Mobile-friendly responsive layout
+- 🎯 Clean component architecture
+- 💅 Beautiful hover effects and animations
+
+## Project Structure
+
+```
+src/
+├── components/
+│   ├── Navbar.tsx & Navbar.css     # Top navigation component
+│   ├── Home.tsx & Home.css         # Hero section
+│   ├── About.tsx & About.css       # About Us section
+│   └── Services.tsx & Services.css # Services section
+├── App.tsx                         # Main app component
+└── App.css                         # Global styles
+```
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
